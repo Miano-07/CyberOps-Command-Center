@@ -1,0 +1,23 @@
+#!/bin/bash
+case "$1" in
+	start)
+		echo "Starting Cyber Monitor..."
+		#Simulate starting a service
+		touch /tmp/cyber-monitor-running
+		;;
+	stop)
+		echo "Stopping Cyber Monitor..."
+		rm -f /tmp/cyber-monitor-running
+		;;
+	status)
+		if [ -f /tmp/cyber-monitor-running ]; then
+			echo "Cyber Monitor: RUNNING"
+		else
+			echo "Cyber Monitor: STOPPED"
+		fi
+		;;
+	*)
+		echo "Usage: $0 {start|stop|status}"
+		exit 1
+		;;
+esac

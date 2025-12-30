@@ -1,0 +1,12 @@
+#Emergency firewall rules for incidence response
+#Block suspicious IP ranges
+ufw deny from 203.0.113.0/24
+ufw deny from 198.51.100.0/24
+
+#Allow essential services
+ufw allow ssh
+ufw allow 80/tcp
+ufw allow 443/tcp
+
+#Enable logging
+ufw logging on

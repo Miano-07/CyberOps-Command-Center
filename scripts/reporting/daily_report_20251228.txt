@@ -1,0 +1,58 @@
+== CYBEROPS DAILY BRIEFING ==
+Generated: Sun Dec 28 22:46:41 EAT 2025
+=============================
+
+System Status:
+-----------------------------
+== Quick Security Assessment ==
+Scan date: Sun Dec 28 22:46:41 EAT 2025
+
+1. Checking for world-writable files: 
+
+2. Checking listening ports: 
+tcp   LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096    127.0.0.53%lo:53        0.0.0.0:*          
+
+3. Checking recent auth failures: 
+Jan 1 10:01:23 server sshd[1235]: Failed password for root from 203.0.113.5
+Jan 1 10:03:12 server sshd[1237]: Failed password for admin from 203.0.113.5
+
+4. Checking disk usage: 
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         283G  105G  178G  37% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            3.9G  164K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.9G   1% /init
+none            3.9G  524K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             283G  105G  178G  37% /mnt/c
+D:\             378G  2.7G  376G   1% /mnt/d
+E:\             293G  103M  293G   1% /mnt/e
+tmpfs           783M   20K  783M   1% /run/user/1000
+
+Assessment Complete!!
+
+Network Activity:
+-----------------------------
+Unique IPs in auth logs:
+      2 192.168.1.100
+      1 192.168.1.101
+      2 203.0.113.5
+
+Evidence Collection: 
+1
+Evidence files collected
+
+Recommendations: 
+-----------------------------
+1. Review failed login attempts
+2. Check disk usage thresholds
+3. Verify backup integrity
+4. Update firewall rules if needed

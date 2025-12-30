@@ -1,0 +1,5 @@
+2024-01-01 10:00:01 CPU load: 25% Memory: 45% Disk: 60%
+2024-01-01 10:01:01 CPU load: 30% Memory: 50% Disk: 61%
+2024-01-01 10:02:01 CRITICAL: Disk usage 95% on /dev/sda1
+2024-01-01 10:03:01 CPU load: 80% Memory: 85% Disk: 96%
+2024-01-01 10:04:01 WARNING: High memory usage

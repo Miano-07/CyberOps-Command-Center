@@ -1,0 +1,8 @@
+INCIDENT REPORT
+Date: Sun Dec 28 23:15:38 EAT 2025
+Suspicious file: evidence/suspicious_files/malicious_script.sh
+Actions taken: 
+- File isolated in evidence directory
+- Permissions reviewed
+- Contents analyzed
+Recommendation: Monitor for further activity

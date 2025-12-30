@@ -1,0 +1,6 @@
+Jan 1 10:00:01 server sshd[1234]: Accepted password for analyst1 from 192.168.1.100
+Jan 1 10:01:23 server sshd[1235]: Failed password for root from 203.0.113.5
+Jan 1 10:02:45 server sshd[1236]: Accepted password for analyst2 from 192.168.1.101
+Jan 1 10:03:12 server sshd[1237]: Failed password for admin from 203.0.113.5
+Jan 1 10:04:33 server sshd[1238]: Accepted password for analyst1 from 192.168.1.100
+Jan 1 10:05:47 server sudo[1240]: analyst1 : TTY=pts/0 ; PWD=/home/analyst1
